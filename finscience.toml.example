@@ -1,0 +1,37 @@
+# Financial Analytics Audit Gate Configuration
+# Copy this file to `finscience.toml` at your project root.
+# `audit_financial_project.py` reads these settings automatically (override author
+# anytime via `--author "Your Name"` or the `FINSCIENCE_AUTHOR` env var).
+
+[project]
+author = "Jane Doe"
+organization = "Acme Financial Advisory"
+
+[audit]
+# Maximum tracked data file size under data/ (in MB)
+max_tracked_data_mb = 5.0
+
+# Currency symbols accepted when verifying Gold JSON headline parity in reports/*.md
+currency_symbols = ["$", "€", "£", "₦"]
+
+# Python filenames allowed to hold palette hex tokens under src/ or app/
+theme_files = ["theme.py"]
+
+# Optional relative POSIX paths or directory prefixes excluded from checks
+ignore_paths = []
+
+# Optional local `.txt` or `.json` banned-phrase wordlists (pinned inside repo, 100% offline)
+# Ships with a curated finance-safe starter list in `wordlists/ai_prose_tells.txt`.
+banned_phrases_files = ["wordlists/ai_prose_tells.txt"]
+
+# Optional inline client-specific phrases blocked from executive deliverables
+extra_banned_phrases = []
+
+# Finance-safe whitelist protecting valid domain terms when using broader third-party wordlists
+allowed_phrases = [
+  "operating leverage",
+  "financial leverage",
+  "comprehensive income",
+  "other comprehensive income",
+  "robust standard errors",
+]

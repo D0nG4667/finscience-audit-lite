@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="author" content="John Doe" />
+  <title>Quarterly Payments Diagnostic</title>
+  <style>
+    :root {
+      --color-primary: #1B2A4A;
+      --color-ink: #1E242B;
+      --color-muted: #52606D;
+      --color-alert: #9E2A2B;
+      --color-positive: #1F6F5B;
+      --color-surface: #F7F9FC;
+      --color-canvas: #FFFFFF;
+      --color-border: #D9E2EC;
+      --radius-card: 8px;
+      --radius-inner: 4px;
+      --shadow-card: 0 1px 3px rgba(16, 27, 51, 0.08);
+      --space-1: 6px;
+      --space-2: 12px;
+      --space-3: 18px;
+      --space-4: 24px;
+      --duration-fast: 150ms;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: var(--space-4) max(var(--space-3), env(safe-area-inset-left));
+      font-family: Inter, system-ui, -apple-system, sans-serif;
+      font-size: 15px;
+      line-height: 1.5;
+      color: var(--color-ink);
+      background: var(--color-surface);
+    }
+    main { max-width: 760px; margin: 0 auto; }
+    h1 {
+      margin: 0 0 var(--space-2);
+      font-size: 24px;
+      font-weight: 700;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+      color: var(--color-primary);
+    }
+    p.subtitle { margin: 0 0 var(--space-4); color: var(--color-muted); }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: var(--space-3);
+    }
+    .kpi-card {
+      padding: var(--space-3);
+      background: var(--color-canvas);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-card);
+    }
+    .kpi-label {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--color-muted);
+    }
+    .kpi-value {
+      margin-top: var(--space-1);
+      font-size: 28px;
+      font-weight: 700;
+      line-height: 1.15;
+      font-variant-numeric: tabular-nums;
+      color: var(--color-ink);
+    }
+    .status-badge {
+      display: inline-block;
+      margin-top: var(--space-2);
+      padding: var(--space-1) var(--space-2);
+      border-radius: var(--radius-inner);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--color-canvas);
+      background: var(--color-alert);
+    }
+    .status-badge.positive { background: var(--color-positive); }
+    button.action-btn {
+      margin-top: var(--space-4);
+      min-height: 44px;
+      padding: 0 var(--space-3);
+      border: 1px solid var(--color-primary);
+      border-radius: var(--radius-card);
+      background: var(--color-primary);
+      color: var(--color-canvas);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: opacity var(--duration-fast) ease;
+    }
+    button.action-btn:focus-visible {
+      outline: 3px solid var(--color-primary);
+      outline-offset: 2px;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      button.action-btn { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Quarterly Payments Diagnostic</h1>
+    <p class="subtitle">Trailing 12-month failed fee opportunity reconciled against the Gold ledger.</p>
+    <section class="kpi-grid" aria-label="Headline metrics">
+      <article class="kpi-card">
+        <div class="kpi-label">Baseline Failed Fee Pool</div>
+        <div class="kpi-value">$2,450,000</div>
+        <span class="status-badge">Action Required: High Leakage</span>
+      </article>
+      <article class="kpi-card">
+        <div class="kpi-label">Verified Recovery Target (P50)</div>
+        <div class="kpi-value">$410,000</div>
+        <span class="status-badge positive">Verified: Filter-Symmetric</span>
+      </article>
+    </section>
+    <button type="button" class="action-btn" onclick="window.print()">Print Executive Summary</button>
+  </main>
+</body>
+</html>

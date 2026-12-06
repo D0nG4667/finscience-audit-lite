@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Run zero-dependency unittest suite
+        run: python -m unittest discover -s tests -v
+
+      - name: Verify self-audit passes on repository root
+        run: python audit_financial_project.py
+
+      - name: Verify broken demo fails and clean demo passes
+        run: |
+          if python audit_financial_project.py --root examples/broken_demo_project; then
+            echo "Expected broken_demo_project to fail" >&2
+            exit 1
+          fi
+          python audit_financial_project.py --root examples/clean_demo_project

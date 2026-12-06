@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 96" width="360" height="96" role="img" aria-labelledby="chart-title">
+  <title id="chart-title">Failed Fee Opportunity by Sector: Media and Entertainment</title>
+  <rect x="0" y="0" width="360" height="96" rx="8" fill="#F7F9FC" stroke="#D9E2EC" stroke-width="1" />
+  <text x="18" y="34" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="600" fill="#1E242B">Media &amp; Entertainment</text>
+  <rect x="18" y="48" width="210" height="18" rx="4" fill="#9E2A2B" />
+  <text x="236" y="62" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600" fill="#1E242B">$912,400</text>
+</svg>

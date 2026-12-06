@@ -1,0 +1,92 @@
+# Finance-Safe AI Prose & Executive Cliché Wordlist (ai_prose_tells.txt)
+#
+# Format: One case-insensitive phrase per line. Blank lines and `#` comments are ignored.
+# Enable in `finscience.toml`:
+#   [audit]
+#   banned_phrases_files = ["wordlists/ai_prose_tells.txt"]
+#   allowed_phrases = [
+#     "operating leverage",
+#     "financial leverage",
+#     "comprehensive income",
+#     "other comprehensive income",
+#     "robust standard errors",
+#   ]
+#
+# Attribution & Upstream Community References:
+# This curated finance-safe starter list is informed by the public taxonomy in:
+# - Wikipedia contributors, "Wikipedia:Signs of AI writing"
+#   https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing (CC BY-SA 4.0)
+#
+# You can also vendor local `.txt` or `.json` files from open-source community
+# wordlists into your repository and point `banned_phrases_files` to them:
+# - CWOnline/AIWords (https://github.com/CWOnline/AIWords) [.txt / .json]
+# - FeedHive/ai-slop-detector (https://github.com/FeedHive/ai-slop-detector) [.json]
+# - ammil-industries/vale-signs-of-ai-writing (https://github.com/ammil-industries/vale-signs-of-ai-writing)
+# - tbhb/vale-ai-tells (https://github.com/tbhb/vale-ai-tells)
+# - tbhb/vale-write-good (https://github.com/tbhb/vale-write-good)
+#
+# Design Note:
+# Bare single words that carry valid accounting or econometric meanings
+# (such as "leverage", "robust", "comprehensive", or "material") are intentionally
+# excluded here. Pair external single-word lists with `[audit].allowed_phrases`.
+
+# 1. Inflated AI Puffery & Metaphorical Clichés
+delve into
+delving into
+deep dive into
+in today's rapidly evolving
+in today's fast-paced
+ever-evolving landscape
+dynamic landscape
+navigating the landscape
+serves as a testament
+stands as a testament
+a testament to
+rich tapestry
+holistic tapestry
+tapestry of
+pivotal journey
+transformative journey
+embark on a journey
+beacon of
+game-changer
+game-changing
+paradigm shift
+unlock seamless
+fostering seamless
+seamless integration
+synergistic approach
+cutting-edge solution
+revolutionize the way
+unparalleled insights
+actionable insights at scale
+
+# 2. Formulaic LLM Filler & Throat-Clearing Transitions
+it is important to note that
+it is worth noting that
+it should be noted that
+it is crucial to understand
+in conclusion, it is clear
+all things considered
+needless to say
+at the end of the day
+on the other hand, it is worth
+as we move forward
+moving forward, it is imperative
+
+# 3. Overblown Academic / Pseudo-Consulting Labels
+scqa synthesis
+forensic verdict
+stochastically exceed
+supra-max
+holistic ecosystem
+multi-faceted approach
+comprehensive overview of the landscape
+underscores the importance of
+highlights the critical importance of
+
+# 4. Accounting Misnomers & Internal Engineering Leaks
+balance sheet crisis
+gaap revenue
+@st.fragment
+polars ledger

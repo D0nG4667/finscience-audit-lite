@@ -1,0 +1,7 @@
+- id: finscience-audit
+  name: Financial Analytics Audit Gate (9 checks)
+  description: Verify financial deliverables, palette SSOT, live Excel formulas, author metadata, secrets/PII, notebooks, and Gold SSOT parity.
+  entry: python audit_financial_project.py
+  language: system
+  pass_filenames: false
+  always_run: true
